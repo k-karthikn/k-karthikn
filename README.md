@@ -16,5 +16,4 @@
 
 <p align="center"><a href="https://github.com/k-karthikn/SungMobile"><picture><source media="(prefers-color-scheme: light)" srcset="assets/repo-2.light.svg"><img src="assets/repo-2.dark.svg" width="48.5%" alt="SungMobile"></picture></a>&nbsp;&nbsp;<a href="https://github.com/k-karthikn/Auto-Typer"><picture><source media="(prefers-color-scheme: light)" srcset="assets/repo-3.light.svg"><img src="assets/repo-3.dark.svg" width="48.5%" alt="Auto-Typer"></picture></a></p>
 
-
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/push.light.svg"><img src="assets/push.dark.svg" width="100%" alt="Profile repository activity"></picture></p>
