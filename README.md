@@ -33,9 +33,5 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/k-karthikn"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sq-link?username=k-karthikn&title=GitHub&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/sq-link?username=k-karthikn&title=GitHub&mode=dark&v=2026-11-11" width="24%" alt="GitHub" /></picture></a>
-</p>
-
-<p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sq-push?username=k-karthikn&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/sq-push?username=k-karthikn&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: everything up-to-date" /></picture>
 </p>
